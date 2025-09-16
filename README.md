@@ -112,7 +112,8 @@ firebase deploy
 
 ## 📸 Screenshot
 
-![screenshot](https://via.placeholder.com/800x400.png?text=Google+Clone+Preview)
+<img width="2554" height="1326" alt="image" src="https://github.com/user-attachments/assets/7b5cc3ca-0b6a-4952-ae1b-ff3ba8ca5817" />
+<img width="2559" height="1326" alt="image" src="https://github.com/user-attachments/assets/60fe15d7-7728-4d8d-b9b7-e8ed30b0d737" />
 
 ---
 
